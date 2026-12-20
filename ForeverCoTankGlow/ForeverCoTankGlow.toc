@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Forever Co-Tank Glow
+## Notes: Recolors Blizzard's tank aggro glow on enemy nameplates: blue when another group tank has taken the mob, teal when only another tank is above your threat.
+## Author: oskar-v-karlsson
+## Version: 0.1.0
+## AllowLoadGameType: forever
+## SavedVariablesPerCharacter: ForeverCoTankGlowCharDB
+## IconTexture: Interface\Icons\Ability_Warrior_DefensiveStance
+## X-License: GPL-2.0-or-later
+
+Glow.lua
